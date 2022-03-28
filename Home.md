@@ -18,7 +18,7 @@
 
 ### [5. Visão Lógica](./Visão-Lógica)
 - [5.1 Visão geral](./Visão-Lógica#visaogeral)
-- [5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura](./visao_logica#pacote)
+- [5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura](./Visão-Lógica#pacote)
 
 ### [6. Visão de Processos](./Visão-de-Processos)
 
