@@ -1,23 +1,23 @@
 # Metas e Restrições da Arquitetura
 
 ## RF001:
-Prioridade: Essencial
+Prioridade: Essencial.<br>
 Descrição: O sistema deve permitir o cadastramento de professores parceiros, instituições de ensinos e responsáveis pelos alunos.
 
 ## RF002: 
-Prioridade: Essencial
+Prioridade: Essencial.<br>
 Descrição: O sistema deve permitir que os professores disponibilizem vídeos e exercícios sobre os contos.
 
 ## RF003: 
-Prioridade: Essencial
+Prioridade: Essencial.<br>
 Descrição: O sistema deve permitir que os alunos acessem os conteúdos relacionados ao conto.
 
 ## RF004: 
-Prioridade: Desejável 
+Prioridade: Desejável. <br>
 Descrição: O sistema disponibiliza opções, aos pais, que autoriza a notificação de novos conteúdos disponibilizados pela plataforma.
 
 ## RF005: 
-Prioridade: Essencial
+Prioridade: Essencial<br>
 Descrição: O sistema deve disponibilizar as opções de pagamento para acesso a plataforma.
 
 ## RNF001: 
