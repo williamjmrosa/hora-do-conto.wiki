@@ -1,5 +1,3 @@
-# Metas e Restrições da Arquitetura
-
 ## RF001:
 Prioridade: Essencial.<br>
 Descrição: O sistema deve permitir o cadastramento de professores parceiros, instituições de ensinos e responsáveis pelos alunos.
