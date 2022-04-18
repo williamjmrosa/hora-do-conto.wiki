@@ -1,1 +1,2 @@
 # Qualidade
+O sistema deve ser desenvolvido de acordo com os padrões da Programação Orientada a Objetos que dizem respeito ao código-fonte, bem como os principais fatores da Qualidade de Software, como: extensibilidade, compatibilidade, portabilidade, integridade e facilidade de uso.
