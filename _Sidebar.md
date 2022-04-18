@@ -29,8 +29,6 @@
 - [8.1 Visão geral](./Visão-da-Implementação#visaogeral)
 - [8.1 Camadas](./Visão-da-Implementação#Camadas)
 
-### [9. Visão de Dados (opcional)](./Visão-de-Dados-(opcional))
+### [9. Tamanho e Desempenho](./Tamanho-e-Desempenho)
 
-### [10. Tamanho e Desempenho](./Tamanho-e-Desempenho)
-
-### [9. Qualidade](./Qualidade)
+### [10. Qualidade](./Qualidade)
