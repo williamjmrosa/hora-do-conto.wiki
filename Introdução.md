@@ -34,10 +34,10 @@ Preencher após a elaboração do documento.
 
 ## 1.5 Visão Geral
 Além desta seção introdutória, o documento apresenta as seguintes seções:<br>
-**Seção 2: Representação Arquitetural<br>** - Na seção de Representação Arquitetural estarão listados os tipos diferentes de visões da organização da arquitetura do software.
-**Seção 3: Metas e Restrições da Arquitetura<br>** - Na seção de Metas e Restrições de Arquitetura, estarão descritas as restrições de requisitos que atingem diretamente a arquitetura do sistema.
-**Seção 4: Visão de Casos de Uso<br>** - Nesta seção encontram-se a representação gráfica dos casos de uso do sistema.
-**Seção 5: Visão Lógica<br>** - Nesta seção estarão descritas a estrutura da arquitetura do sistema.
-**Seção 6: Visão de Processos<br>** - Nesta seção estará a descrição sobre os atributos de qualidade do sistema, de tempo de execução, como por exemplo desempenho e confiabilidade. 
-**Seção 7: Visão da Implementação<br>** - Nesta seção, estarão listados os recursos tecnológicos como frameworks, tipo de linguagem de programação, banco de dados e recursos de design que serão utilizados no desenvolvimento do sistema.
-**Seção 8: Qualidade<br>** - Nesta seção, estarão descritos os padrões abordados com relação ao código-fonte, bem como os principais fatores da Qualidade de Software, como: extensibilidade, compatibilidade, portabilidade, integridade e facilidade de uso.
+**Seção 2: Representação Arquitetural** - Na seção de Representação Arquitetural estarão listados os tipos diferentes de visões da organização da arquitetura do software.<br>
+**Seção 3: Metas e Restrições da Arquitetura** - Na seção de Metas e Restrições de Arquitetura, estarão descritas as restrições de requisitos que atingem diretamente a arquitetura do sistema.<br>
+**Seção 4: Visão de Casos de Uso** - Nesta seção encontram-se a representação gráfica dos casos de uso do sistema.<br>
+**Seção 5: Visão Lógica** - Nesta seção estarão descritas a estrutura da arquitetura do sistema.<br>
+**Seção 6: Visão de Processos** - Nesta seção estará a descrição sobre os atributos de qualidade do sistema, de tempo de execução, como por exemplo desempenho e confiabilidade.<br>
+**Seção 7: Visão da Implementação** - Nesta seção, estarão listados os recursos tecnológicos como frameworks, tipo de linguagem de programação, banco de dados e recursos de design que serão utilizados no desenvolvimento do sistema.<br>
+**Seção 8: Qualidade** - Nesta seção, estarão descritos os padrões abordados com relação ao código-fonte, bem como os principais fatores da Qualidade de Software, como: extensibilidade, compatibilidade, portabilidade, integridade e facilidade de uso.<br>
