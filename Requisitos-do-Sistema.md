@@ -1,5 +1,3 @@
-<a name='RequisitosFuncionais'>
-
  ## **Requisitos Funcionais**
 ## RF001:
 **Prioridade:** Essencial.<br>
@@ -20,8 +18,6 @@
 ## RF005: 
 **Prioridade**: Essencial<br>
 **Descrição:** O sistema deve disponibilizar as opções de pagamento para acesso a plataforma.<br>
-
-<a name='RequisitosNaoFuncionais'>
 
  ## **Requisitos Não Funcionais**
 ## RNF001: 
