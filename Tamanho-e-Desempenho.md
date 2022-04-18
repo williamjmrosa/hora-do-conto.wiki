@@ -1,1 +1,2 @@
 # Tamanho e Desempenho
+A aplicação deve rodar por meio de um site na versão web para os clientes e para dispositivos móveis na forma responsiva de acordo com os dispositivos dos usuários. Respeitando a capacidade de usuários simultâneos, com recursos necessários para manter os acessos da mesma camada.
