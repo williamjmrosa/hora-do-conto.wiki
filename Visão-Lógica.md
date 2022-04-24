@@ -3,7 +3,7 @@
 <a name='visaogeral'>
 
 ## 5.1 Visão geral
-<p>Descreve as classes e dinâmicas utilizadas no padrão de arquitetura que será utilizado no desenvolvimento do sistema.</p>
+Descreve as classes e dinâmicas utilizadas no padrão de arquitetura que será utilizado no desenvolvimento do sistema.
 <br>![Visão Lógica](https://github.com/williamjmrosa/hora-do-conto/blob/main/VisãoLógica.PNG)
 <a name='pacote'>
 
