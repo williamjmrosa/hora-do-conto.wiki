@@ -3,25 +3,20 @@
 <a name='visaogeral'>
 
 ## 6.1 Visão geral
-Descreve as classes e dinâmicas utilizadas no padrão de arquitetura que será utilizado no desenvolvimento do sistema.
-<br><br>![Visão Lógica](https://github.com/williamjmrosa/hora-do-conto/blob/main/VisãoLógica.PNG)
+A visão lógica define a estrutura da arquitetura. O padrão de arquitetura utilizado para o desenvolvimento do sistema é o MVC, conforme diagrama abaixo:
+<br><br>![Visão Lógica](https://github.com/williamjmrosa/hora-do-conto/blob/main/MVC.png)
 <a name='pacote'>
 
-* View: Componente que contém as visões do projeto, ou seja, as interfaces,
-formulários e entre outras coisas;
+* View: Resposta a requisições, apresenta as interfaces, formulários e etc. Para fazê-la são utilizados os recursos para implementações visuais, como: HTML, CSS, Template Engine e etc;
 
-* Controller: Componente que recebe as informações e requisições do pacote view
-e os despacha para devida classe de controle, o controller se comunica com classes
-BusinessLogic que contém as regras de negócio do sistema;
+* Controller: Faz requisições para a View, para o Model e para a Regra de Negócio, ou seja, realiza a coordenação do fluxo da aplicação.
 
-* Action: pacote que receberá as informações e requisições do pacote
-controller e os atribui às respectivas classes;
+* Action (Model): Recebe as informações e requisições do pacote Controller e os atribui às respectivas classes do pacote Bean e do pacote
+Persistence, utilizando dados de seus modelos;
 
-* Bean: pacote que recebe e armazena as informações referentes a seus respectivos
-objetos;
+* Bean: Pacote responsável por receber e armazenar as informações para seus respectivos objetos;
 
-* Persistence: pacote que recebe as requisições e realiza as operações relacionadas
-ao Banco de Dados;
+* Persistence: Recebe requisições e realiza as operações relacionadas ao Banco de Dados, utilizando os dados provenientes do pacote Bean. O pacote Persistence também pode enviar dados para o View;
 
 ## 6.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
