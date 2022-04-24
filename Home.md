@@ -24,9 +24,6 @@
 
 ### [8. Visão da Implementação](./Visão-da-Implementação)
 
-- [8.1 Visão geral](./Visão-da-Implementação#visaogeral)
-- [8.1 Camadas](./Visão-da-Implementação#Camadas)
-
 ### [9. Tamanho e Desempenho](./Tamanho-e-Desempenho)
 
 ### [10. Qualidade](./Qualidade)
