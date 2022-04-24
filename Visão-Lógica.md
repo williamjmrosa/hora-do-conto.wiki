@@ -2,7 +2,7 @@
 
 <a name='visaogeral'>
 
-## 5.1 Visão geral
+## 6.1 Visão geral
 Descreve as classes e dinâmicas utilizadas no padrão de arquitetura que será utilizado no desenvolvimento do sistema.
 <br><br>![Visão Lógica](https://github.com/williamjmrosa/hora-do-conto/blob/main/VisãoLógica.PNG)
 <a name='pacote'>
@@ -23,6 +23,6 @@ objetos;
 * Persistence: pacote que recebe as requisições e realiza as operações relacionadas
 ao Banco de Dados;
 
-## 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+## 6.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
 
