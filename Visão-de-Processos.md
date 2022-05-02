@@ -1,1 +1,2 @@
 # Visão de Processos
+Para a Visão de Processos, necessitamos realizar um diagrama de atividade, no entanto, precisamos das classes do sistema para resolvê-lo. Portanto, assim que tivermos as classes, implementaremos o diagrama.
