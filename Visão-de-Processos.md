@@ -1,2 +1,3 @@
 # Visão de Processos
-Para a Visão de Processos, necessitamos realizar um diagrama de atividade, no entanto, precisamos das classes do sistema para resolvê-lo. Portanto, assim que tivermos as classes, implementaremos o diagrama.
+A representação gráfica da visão de processos está representada por um Diagrama de Atividades, ou seja, diferentemente dos diagramas de classes e de caso de uso, trata-se de um diagrama que demonstra os aspectos dinâmicos do software.<br><br>
+![Visão de Processos - Diagrama de Atividade](https://github.com/williamjmrosa/hora-do-conto/blob/main/Vis%C3%A3o%20de%20Processos%20-%20Diagrama%20de%20Atividade.png)
