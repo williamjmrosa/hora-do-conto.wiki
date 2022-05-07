@@ -17,6 +17,3 @@ Persistence, utilizando dados de seus modelos;
 * _**Bean**_: Pacote responsável por receber e armazenar as informações para seus respectivos objetos;
 
 * _**Persistence**_: Recebe requisições e realiza as operações relacionadas ao Banco de Dados, utilizando os dados provenientes do pacote Bean. O pacote Persistence também pode enviar dados para o View;
-
-## 6.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
-Para desenvolver os pacotes de Design, precisamos das classes do sistema para resolvê-lo. Portanto, assim que tivermos as classes, implementaremos o diagrama.
